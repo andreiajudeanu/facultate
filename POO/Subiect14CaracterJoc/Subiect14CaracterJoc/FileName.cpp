@@ -77,14 +77,14 @@ public:
 				_nrAbilitatiAdversar--;
 			}
 			//aici puteam folosi functia adaugaPutereAtac() nu mi-am dat seama
-			/*int* aux = new int[this->nrAbilitati + 1];
+			int* aux = new int[this->nrAbilitati + 1];
 			for (int i = 0; i < this->nrAbilitati; i++) {
 				aux[i] = this->putereAtac[i];
 			}
 			aux[this->nrAbilitati] = _putereAtacAdversar[indiceMaxim];
 			delete[] this->putereAtac;
 			this->putereAtac = aux;
-			this->nrAbilitati++;*/
+			this->nrAbilitati++;
 
 		}
 	}
